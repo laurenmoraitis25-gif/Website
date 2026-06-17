@@ -1,0 +1,14 @@
+[[plugins]]
+package = "netlify-plugin-add-instagram"
+
+[plugins.inputs]
+# Where the image files and JSON will be saved in your repo
+imageFolder = "src/images/instagram"
+dataFile = "src/_data/instagram.json"
+
+# Set cache (Time-To-Live in seconds)
+feedTTL = 30 
+imageTTL = 1209600 
+
+# The Instagram username you want to display
+username = "your_instagram_thesafibar"
